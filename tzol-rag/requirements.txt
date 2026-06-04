@@ -1,0 +1,31 @@
+# Base de datos
+sqlalchemy==2.0.36
+asyncpg==0.30.0
+pgvector==0.3.6
+
+# Validación y schemas
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# APIs externas
+openai==1.57.4
+anthropic==0.40.0
+
+# Excel
+openpyxl==3.1.5
+
+# Configuración
+python-dotenv==1.0.1
+
+# Retries con backoff
+tenacity==9.0.0
+
+# Utilidades
+python-slugify==8.0.4
+
+# Tests
+pytest==8.3.4
+pytest-asyncio==0.24.0
+
+# Logging estructurado
+structlog==24.4.0
